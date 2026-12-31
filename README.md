@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1>Hi, I'm Roberto! 
 
-<!--
-**robrodri1/robrodri1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>🛡️ Cybersecurity Projects:</h2>
 
-Here are some ideas to get you started:
+  
+<h2>💻 Active Directory Home Lab:</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>📃 Certifications </h2>
+
+*[Comptia Security +] (https://www.credly.com/badges/ac353f47-6f9c-443e-9dc3-5ee05c6ba82c/linked_in?t=tdt342)
+
+<h2> 🤳 Connect with me:</h2>
+
+[Linkedin] https://www.linkedin.com/in/roberto-rodriguez-23a37a12a/
+
+
+
